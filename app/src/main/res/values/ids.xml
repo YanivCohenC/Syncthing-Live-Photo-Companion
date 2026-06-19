@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="txtStatus" type="id" />
+    <item name="txtPermissions" type="id" />
+    <item name="txtLogs" type="id" />
+    <item name="btnScanBuffer" type="id" />
+    <item name="btnScanDcim" type="id" />
+    <item name="btnRestartService" type="id" />
+</resources>
